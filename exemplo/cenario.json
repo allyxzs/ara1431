@@ -1,0 +1,9 @@
+{
+  "start_temp_k": 240,
+  "target_temp_k": 282,
+  "pressure_kpa": 6,
+  "ghg_k_century": 3.4,
+  "albedo_k_century": 0.8,
+  "pressure_gain": 2.5,
+  "max_centuries": 60
+}
